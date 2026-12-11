@@ -1,0 +1,108 @@
+.root {
+    -fx-background-color: #FAF6F0;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+.titulo-principal {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4A2511;
+}
+
+.subtitulo {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #6B3E26;
+}
+
+.panel-tarjeta {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8px;
+    -fx-border-color: #E5D9C8;
+    -fx-border-radius: 8px;
+    -fx-padding: 14px;
+}
+
+.button {
+    -fx-background-color: #7C3F23;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #5E2E18;
+}
+
+.button:pressed {
+    -fx-background-color: #422010;
+}
+
+.boton-secundario {
+    -fx-background-color: #6B7280;
+}
+
+.boton-secundario:hover {
+    -fx-background-color: #4B5563;
+}
+
+.boton-peligro {
+    -fx-background-color: #B91C1C;
+}
+
+.boton-peligro:hover {
+    -fx-background-color: #991B1B;
+}
+
+.boton-avanzar {
+    -fx-background-color: #1D6F42;
+}
+
+.boton-avanzar:hover {
+    -fx-background-color: #155733;
+}
+
+.text-field, .combo-box {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D6C7B2;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 5px 8px;
+}
+
+.text-field:focused {
+    -fx-border-color: #7C3F23;
+}
+
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E5D9C8;
+    -fx-border-radius: 6px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #EFE5D8;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #4A2511;
+    -fx-font-weight: bold;
+}
+
+.mensaje-info {
+    -fx-text-fill: #4A2511;
+    -fx-font-weight: bold;
+}
+
+.mensaje-exito {
+    -fx-text-fill: #15803D;
+    -fx-font-weight: bold;
+}
+
+.mensaje-error {
+    -fx-text-fill: #DC2626;
+    -fx-font-weight: bold;
+}
